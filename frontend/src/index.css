@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1A315E;
+  --color-background-dark: #1A315E;
+  --color-legalario-yellow: #F9B233;
+  --font-display: "Inter", sans-serif;
+}
+
+body {
+    background: var(--color-background-dark);
+    background-attachment: fixed;
+    color: #f8fafc;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.glass-glow-blue {
+    background: rgba(26, 49, 94, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.glass-glow-green {
+    background: rgba(16, 185, 129, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    box-shadow: 0 0 20px rgba(16, 185, 129, 0.1);
+}
+
+.glass-glow-red {
+    background: rgba(239, 68, 68, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.1);
+}
+
+.glow-icon {
+    filter: drop-shadow(0 0 8px currentColor);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+@layer base {
+  input[type="text"],
+  select,
+  textarea {
+      background-color: rgba(255, 255, 255, 0.05) !important;
+      border-color: rgba(255, 255, 255, 0.1) !important;
+      color: white !important;
+      outline: none;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+      color: rgba(255, 255, 255, 0.4) !important;
+  }
+
+  option {
+      background-color: #1A315E;
+      color: white;
+  }
+}
